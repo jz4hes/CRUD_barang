@@ -1,0 +1,115 @@
+* { 
+    box-sizing: border-box; 
+} 
+body { 
+    font-family: Arial, sans-serif; 
+    background-color: #f4f6f8; 
+    margin: 0; 
+    padding: 0; 
+} 
+.container { 
+    width: 90%; 
+    max-width: 900px;
+    margin: 30px auto;
+}
+h1 { 
+    text-align: center; 
+    margin-bottom: 5px; 
+    color: #2c3e50; 
+} 
+  
+.subtitle { 
+    text-align: center; 
+    color: #666; 
+    margin-bottom: 30px; 
+} 
+  
+.card { 
+    background-color: white; 
+    padding: 20px; 
+    margin-bottom: 25px; 
+    border-radius: 8px; 
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1); 
+} 
+  
+h2 { 
+    margin-top: 0; 
+    color: #34495e; 
+} 
+  
+.form-group { 
+    margin-bottom: 15px; 
+} 
+  
+label { 
+    display: block; 
+    margin-bottom: 6px; 
+    font-weight: bold; 
+} 
+  
+input { 
+    width: 100%; 
+    padding: 10px; 
+    border: 1px solid #cccccc; 
+    border-radius: 5px; 
+    font-size: 14px; 
+} 
+  
+button { 
+    padding: 10px 15px; 
+    border: none; 
+    border-radius: 5px; 
+    cursor: pointer; 
+    margin-right: 5px; 
+    font-size: 14px; 
+} 
+  
+#btnSimpan { 
+    background-color: #3498db; 
+    color: white; 
+} 
+  
+#btnBatal { 
+    background-color: #95a5a6; 
+    color: white; 
+} 
+  
+.btn-edit { 
+    background-color: #f1c40f; 
+    color: black; 
+} 
+  
+.btn-hapus { 
+    background-color: #e74c3c; 
+    color: white; 
+}
+
+button:hover { 
+    opacity: 0.85; 
+} 
+table { 
+    width: 100%; 
+    border-collapse: collapse; 
+    margin-top: 15px; 
+} 
+table th, 
+table td { 
+    border: 1px solid #dddddd; 
+    padding: 10px; 
+    text-align: center; 
+} 
+table th { 
+    background-color: #3498db; 
+    color: white; 
+} 
+table tr:nth-child(even) { 
+    background-color: #f9f9f9; 
+} 
+@media screen and (max-width: 600px) { 
+    table { 
+        font-size: 12px; 
+    } 
+    button { 
+        margin-bottom: 5px; 
+    } 
+}
